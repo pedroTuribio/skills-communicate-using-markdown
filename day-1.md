@@ -9,3 +9,11 @@
 - [ ] Convert my first blog post into an actual webpage.
 
 ## Review
+
+Segue um exemplo de código em Dart:
+
+```dart
+void main() {
+  print('Bem-vindo ao meu portfólio!');
+}
+```
