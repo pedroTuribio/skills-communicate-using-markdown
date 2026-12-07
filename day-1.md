@@ -1,10 +1,8 @@
-# Bem-vindo ao meu portfólio
+# Daily Learning
 
 ## Morning Planning
 
-![GitHub Octocat](https://octodex.github.com/images/yaktocat.png)
-
-<img alt="GitHub Octocat" src="https://octodex.github.com/images/yaktocat.png" width="100" align="right">
+<img alt="Cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="100" align="right">
 
 - [x] Configurar GitHub
 - [ ] Publicar projetos
@@ -14,10 +12,16 @@
 
 ## Review
 
-Segue um exemplo de código em Dart:
+![GitHub Octocat](https://octodex.github.com/images/yaktocat.png)
 
 ```dart
 void main() {
-  print('Bem-vindo ao meu portfólio!');
+  print('Hello, world!');
 }
+```
+
+Convert an image or video from dark mode to light mode using [ffmpeg](https://www.ffmpeg.org)
+
+```bash
+ffmpeg -i input.mp4 -vf "negate,hue=h=180,eq=contrast=1.2:saturation=1.1" output.mp4
 ```
